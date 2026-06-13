@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="6" passed="4" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-11T08:42:04 IST" name="Default suite" finished-at="2026-06-11T08:42:09 IST" duration-ms="4706">
+    <groups>
+    </groups>
+    <test started-at="2026-06-11T08:42:04 IST" name="Default test" finished-at="2026-06-11T08:42:09 IST" duration-ms="4706">
+      <class name="uitest.LaunchBrowser">
+        <test-method is-config="true" signature="browsersetup()[pri:0, instance:uitest.LaunchBrowser@15043a2f]" started-at="2026-06-11T08:42:04 IST" name="browsersetup" finished-at="2026-06-11T08:42:06 IST" duration-ms="2402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browsersetup -->
+        <test-method signature="launchappandvalidatetitle()[pri:0, instance:uitest.LaunchBrowser@15043a2f]" started-at="2026-06-11T08:42:06 IST" name="launchappandvalidatetitle" finished-at="2026-06-11T08:42:07 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchappandvalidatetitle -->
+        <test-method signature="invalidLoginTest()[pri:1, instance:uitest.LaunchBrowser@15043a2f]" started-at="2026-06-11T08:42:07 IST" name="invalidLoginTest" finished-at="2026-06-11T08:42:08 IST" duration-ms="1148" status="FAIL">
+          <exception class="java.lang.RuntimeException">
+            <message>
+              <![CDATA[Failed to read Excel data: Sheet 'LoginData' not found.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.RuntimeException: Failed to read Excel data: Sheet 'LoginData' not found.
+at utilities.ExcelUtils.getTestData(ExcelUtils.java:75)
+at uitest.LaunchBrowser.invalidLoginTest(LaunchBrowser.java:56)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Sheet 'LoginData' not found.
+at utilities.ExcelUtils.getTestData(ExcelUtils.java:24)
+... 29 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.RuntimeException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method signature="emptyCredentialsTest()[pri:2, instance:uitest.LaunchBrowser@15043a2f]" started-at="2026-06-11T08:42:08 IST" name="emptyCredentialsTest" finished-at="2026-06-11T08:42:08 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyCredentialsTest -->
+        <test-method signature="lockedUserTest()[pri:3, instance:uitest.LaunchBrowser@15043a2f]" started-at="2026-06-11T08:42:08 IST" name="lockedUserTest" finished-at="2026-06-11T08:42:08 IST" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lockedUserTest -->
+        <test-method signature="logintoapp()[pri:4, instance:uitest.LaunchBrowser@15043a2f]" started-at="2026-06-11T08:42:08 IST" name="logintoapp" finished-at="2026-06-11T08:42:08 IST" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintoapp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:uitest.LaunchBrowser@15043a2f]" started-at="2026-06-11T08:42:08 IST" name="tearDown" finished-at="2026-06-11T08:42:09 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- uitest.LaunchBrowser -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
